@@ -39,6 +39,24 @@ const projects = [
   },
   {
     id: 2,
+    title: "Entry Ecommerce API Backend",
+    description:
+      "API RESTful pour la gestion complète d'une plateforme e-commerce : authentification sécurisée (JWT), gestion du catalogue produits, panier et passage de commandes.",
+    image: "/projects/EntryApi.png", // Image représentant la doc de l'API ou le schéma de la base de données
+    tags: [
+      "Node.js",
+      "Express.js",
+      "REST API",
+      "JWT",
+      "Prisma",
+      "JavaScript",
+    ],
+    demoUrl: "#", // Remplace par l'URL du déploiement (Render, Railway...) ou de la doc Postman/Swagger si disponible
+    githubUrl:
+      "https://github.com/GetsmarterStudents/ecommerce_entry_api_getsmarter_react_jour_janvier_2025/tree/develop/src",
+  },
+  {
+    id: 3,
     title: "ShortDrama Africa Dashboard",
     description:
       "Tableau de bord interactif de l'application mobile ShortDrama Africa, avec visualisation de données en temps réel.",
@@ -56,15 +74,52 @@ const projects = [
       "https://github.com/GetsmarterStudentProjects/ShortDramaAfrica_web/tree/master/ShortDrama_Africa",
   },
   {
-    id: 3,
+    id: 4,
     title: "Application Mobile Shoea",
     description:
       "Interface mobile de l'application Entry. concus avec une implementation de chat en temps reel pour illustrer nos connaissance de Socket Io et Socket Io Client",
     image:
-      "https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&q=80&w=800",
+      "/projects/Shoe.png", // Remplace par le chemin réel de ton image ou mock
     tags: ["React Native", "Node.js", "Stripe", "Socket Io", "Express"],
     demoUrl: "#",
-    githubUrl: "https://github.com/GetsmarterStudents/RN_shoea_jour_janvier_2025",
+    githubUrl:
+      "https://github.com/GetsmarterStudents/RN_shoea_jour_janvier_2025",
+  },
+  {
+    id: 5,
+    title: "ShortDrama Africa Mobile",
+    description:
+      "Application mobile de streaming de vidéos courtes (format vertical) avec intégration du paiement mobile money pour l'accès aux contenus premium.",
+    image: "/projects/ShortDramaMobile.png", // Remplace par le chemin réel de ton image ou mock
+    tags: [
+      "React Native CLI",
+      "TypeScript",
+      "Node.js",
+      "Prisma",
+      "CamPay API",
+      "Redux Toolkit",
+    ],
+    demoUrl: "#", // Ou lien vers la landing page / APK si disponible
+    githubUrl:
+      "https://github.com/GetsmarterStudentProjects/ShortDramaAfrica_mobile", // Ajuste selon l'URL exacte de ton dépôt
+  },
+  {
+    id: 6,
+    title: "ShortDrama Africa API Backend",
+    description:
+      "API RESTful robuste gérant l'authentification, le traitement des médias via Cloudinary, la gestion des abonnements et l'intégration des paiements mobile money via CamPay.",
+    image: "/projects/ShortDramaApi.png", // Une illustration de ton schéma DB ou Swagger
+    tags: [
+      "Node.js",
+      "Express.js",
+      "Prisma ORM",
+      "PostgreSQL",
+      "REST API",
+      "JWT",
+    ],
+    demoUrl: "#", // Ou le lien de ta doc Swagger / Postman
+    githubUrl:
+      "https://github.com/GetsmarterStudentProjects/ShortDramaAfrica_api/tree/develop", // Remplace par ton lien exact
   },
 ];
 

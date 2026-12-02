@@ -69,7 +69,7 @@ export const AboutSection = () => {
               </a>
 
               <a
-                href="/CV_NDJASSAB_WILLY.zip"
+                href="/NDJASSAB_NOUMTCHUE_WILLY.zip"
                 // target="_blank"
                 download
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-all duration-300 hover:scale-105 active:scale-95"
